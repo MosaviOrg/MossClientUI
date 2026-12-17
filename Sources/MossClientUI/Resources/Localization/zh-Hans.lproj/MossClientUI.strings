@@ -1,0 +1,30 @@
+// Component strings are synchronized from Crowdin. Do not edit them manually.
+
+"gender_option_he" = "男";
+"gender_option_she" = "女";
+"gender_selection_title" = "设置性别";
+"image_preview_full_photo" = "查看原图";
+"image_preview_image_save_failed" = "保存失败";
+"image_preview_image_saved" = "保存成功";
+"image_preview_qr_code" = "识别二维码";
+"image_preview_save_photo" = "保存到手机";
+"image_preview_title" = "图片";
+"media_upload_album" = "从手机相册选择";
+"media_upload_camera" = "拍照";
+"system_popup_camera_desc" = "启用后可以拍照或录制视频添加到帖子及聊天中，或者在视频聊天中让对方看到自己。";
+"system_popup_camera_title" = "去开启相机权限";
+"system_popup_microphone_desc" = "启用后可以在录制视频时同时录制声音，或者在语音与视频聊天中与对方对话。";
+"system_popup_microphone_title" = "去开启麦克风权限";
+"system_popup_set" = "开启";
+"toast_copy_success" = "已复制";
+"toast_network_error" = "网络错误，请重试";
+"universal_cancel_button" = "取消";
+"universal_disclaimer_third_party_service_popup_noshow_again" = "下次不再显示";
+"universal_done_button" = "完成";
+"universal_loading" = "加载中...";
+"universal_save_button" = "保存";
+"universal_search" = "搜索";
+"universal_shared_success_toast" = "已分享";
+"web_open_external_button" = "打开";
+"web_open_external_message" = "此链接将离开本应用并打开：\n%@";
+"web_open_external_title" = "在其他应用中打开？";

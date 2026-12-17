@@ -1,0 +1,30 @@
+// Component strings are synchronized from Crowdin. Do not edit them manually.
+
+"gender_option_he" = "Муж.";
+"gender_option_she" = "Жен.";
+"gender_selection_title" = "Выбрать пол";
+"image_preview_full_photo" = "Посмотреть оригинал";
+"image_preview_image_save_failed" = "Не удалось сохранить";
+"image_preview_image_saved" = "Сохранение успешно";
+"image_preview_qr_code" = "Распознать QR";
+"image_preview_save_photo" = "Сохранить фотографию";
+"image_preview_title" = "Фото";
+"media_upload_album" = "Выбрать из альбома";
+"media_upload_camera" = "Сделать фото";
+"system_popup_camera_desc" = "После активации можно фотографировать или записывать видео и добавлять их в посты и чаты, а также позволять собеседнику видеть вас в видеочате.";
+"system_popup_camera_title" = "Включить доступ к камере";
+"system_popup_microphone_desc" = "Позволяет записывать звук во время записи видео или общаться с друзьями с помощью голосовых или видеозвонков.";
+"system_popup_microphone_title" = "Разрешить доступ к микрофону";
+"system_popup_set" = "установить";
+"toast_copy_success" = "Скопировано";
+"toast_network_error" = "Сетевая ошибка";
+"universal_cancel_button" = "отменить";
+"universal_disclaimer_third_party_service_popup_noshow_again" = "Больше не показывать";
+"universal_done_button" = "Готово";
+"universal_loading" = "Загрузка...";
+"universal_save_button" = "Сохранить";
+"universal_search" = "Поиск";
+"universal_shared_success_toast" = "Успешно поделились";
+"web_open_external_button" = "Открыть";
+"web_open_external_message" = "Эта ссылка откроется вне приложения:\n%@";
+"web_open_external_title" = "Открыть в другом приложении?";

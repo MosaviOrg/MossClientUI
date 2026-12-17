@@ -1,0 +1,30 @@
+// Component strings are synchronized from Crowdin. Do not edit them manually.
+
+"gender_option_he" = "Male";
+"gender_option_she" = "Female";
+"gender_selection_title" = "Set Gender";
+"image_preview_full_photo" = "Full image";
+"image_preview_image_save_failed" = "Failed to save";
+"image_preview_image_saved" = "Saved";
+"image_preview_qr_code" = "Scan QR Code";
+"image_preview_save_photo" = "Save Photo";
+"image_preview_title" = "Photo";
+"media_upload_album" = "Choose from Album";
+"media_upload_camera" = "Take Photo";
+"system_popup_camera_desc" = "You will be able send photos and videos in chats，or chat with friends via video call.";
+"system_popup_camera_title" = "Allow access to your camera";
+"system_popup_microphone_desc" = "Allow to record sound while recording a video or chat with friends via voice or video call.";
+"system_popup_microphone_title" = "Allow access to your microphone";
+"system_popup_set" = "Enable";
+"toast_copy_success" = "Copied";
+"toast_network_error" = "Network error";
+"universal_cancel_button" = "Cancel";
+"universal_disclaimer_third_party_service_popup_noshow_again" = "Don't show again";
+"universal_done_button" = "Done";
+"universal_loading" = "Loading...";
+"universal_save_button" = "Save";
+"universal_search" = "Search";
+"universal_shared_success_toast" = "Shared successfully";
+"web_open_external_button" = "Open";
+"web_open_external_message" = "This link will leave the app and open:\n%@";
+"web_open_external_title" = "Open in another app?";

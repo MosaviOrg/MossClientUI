@@ -1,0 +1,30 @@
+// Component strings are synchronized from Crowdin. Do not edit them manually.
+
+"gender_option_he" = "ชาย";
+"gender_option_she" = "หญิง";
+"gender_selection_title" = "กำหนดเพศ";
+"image_preview_full_photo" = "ภาพเต็ม";
+"image_preview_image_save_failed" = "บันทึกไม่สำเร็จ";
+"image_preview_image_saved" = "บันทึกแล้ว";
+"image_preview_qr_code" = "สแกนคิวอาร์โค้ด";
+"image_preview_save_photo" = "บันทึกรูปภาพ";
+"image_preview_title" = "รูปถ่าย";
+"media_upload_album" = "เลือกจากอัลบั้ม";
+"media_upload_camera" = "ถ่ายรูป";
+"system_popup_camera_desc" = "คุณจะสามารถส่งรูปภาพและวิดีโอในแชท หรือแชทกับเพื่อน ๆ ผ่านวิดีโอคอลได้";
+"system_popup_camera_title" = "อนุญาตให้เข้าถึงกล้องของคุณ";
+"system_popup_microphone_desc" = "อนุญาตให้บันทึกเสียงขณะบันทึกวิดีโอหรือสนทนากับเพื่อนผ่านการโทรด้วยเสียงหรือวิดีโอ";
+"system_popup_microphone_title" = "อนุญาตให้เข้าถึงไมโครโฟนของคุณ";
+"system_popup_set" = "เปิดใช้งาน";
+"toast_copy_success" = "คัดลอกแล้ว";
+"toast_network_error" = "ข้อผิดพลาดเครือข่าย";
+"universal_cancel_button" = "ยกเลิก";
+"universal_disclaimer_third_party_service_popup_noshow_again" = "ไม่ต้องแสดงอีก";
+"universal_done_button" = "เสร็จแล้ว";
+"universal_loading" = "กำลังโหลด...";
+"universal_save_button" = "บันทึก";
+"universal_search" = "ค้นหา";
+"universal_shared_success_toast" = "แชร์สำเร็จแล้ว";
+"web_open_external_button" = "เปิด";
+"web_open_external_message" = "ลิงก์นี้จะออกจากแอปและเปิด:\n%@";
+"web_open_external_title" = "เปิดในแอปอื่นหรือไม่";

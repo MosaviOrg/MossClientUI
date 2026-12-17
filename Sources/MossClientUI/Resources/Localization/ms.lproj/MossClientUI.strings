@@ -1,0 +1,30 @@
+// Component strings are synchronized from Crowdin. Do not edit them manually.
+
+"gender_option_he" = "Lelaki";
+"gender_option_she" = "Perempuan";
+"gender_selection_title" = "Tetapkan Jantina";
+"image_preview_full_photo" = "Imej penuh";
+"image_preview_image_save_failed" = "Gagal menyimpan";
+"image_preview_image_saved" = "Disimpan";
+"image_preview_qr_code" = "Imbas Kod QR";
+"image_preview_save_photo" = "Simpan Foto";
+"image_preview_title" = "Foto";
+"media_upload_album" = "Pilih daripada Album";
+"media_upload_camera" = "Ambil Foto";
+"system_popup_camera_desc" = "Anda boleh menghantar foto dan video dalam sembang, atau bersembang dengan rakan melalui panggilan video.";
+"system_popup_camera_title" = "Benarkan akses kepada kamera anda";
+"system_popup_microphone_desc" = "Benarkan merakam bunyi semasa merakam video atau bersembang dengan rakan melalui panggilan suara atau video.";
+"system_popup_microphone_title" = "Benarkan akses kepada mikrofon anda";
+"system_popup_set" = "Dayakan";
+"toast_copy_success" = "Disalin";
+"toast_network_error" = "Ralat rangkaian";
+"universal_cancel_button" = "Batal";
+"universal_disclaimer_third_party_service_popup_noshow_again" = "Jangan tunjukkan lagi";
+"universal_done_button" = "Selesai";
+"universal_loading" = "Memuatkan...";
+"universal_save_button" = "Simpan";
+"universal_search" = "Carian";
+"universal_shared_success_toast" = "Berjaya dikongsi";
+"web_open_external_button" = "Buka";
+"web_open_external_message" = "Pautan ini akan meninggalkan apl dan membuka:\n%@";
+"web_open_external_title" = "Buka dalam apl lain?";
