@@ -21,8 +21,8 @@ Link the `MossClientUI` product to the App target and import it:
 import MossClientUI
 ```
 
-[Package.swift](Package.swift) brings in the remote MossClientCore `0.8.0`
-(including Core and Net) and MossKit `2.0.0`. The manifest is the source of truth
+[Package.swift](Package.swift) brings in the remote MossClientCore `0.8.12`
+(including Core and Net) and MossKit `2.0.2`. The manifest is the source of truth
 for dependencies and version constraints; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for licenses.
 
